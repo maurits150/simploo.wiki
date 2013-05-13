@@ -2,6 +2,6 @@
 
 [[Simple Inheritance Example|Simple-Inheritance-Example]]
 
-[[Simple Interface Example|Simple-Interace-Example]]
+[[Simple Interface Example|Simple-Interface-Example]]
 
 [[Inheritance and Interfaces Example|Simple-Inheritance-And-Interfaces-Example]]

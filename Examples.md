@@ -1,8 +1,7 @@
-[[Simple Class|SimpleClassExample]]
+[[Simple Class Example|Simple-Class-Example]]
 
-[[Simple Inheritance|SimpleInheritanceExample]]
+[[Simple Inheritance Example|Simple-Inheritance-Example]]
 
-[[Simple Interface|SimpleInteraceExample]]
+[[Simple Interface Example|Simple-Interace-Example]]
 
-[[Inheritance and Interfaces|SimpleInheritanceAndInterfacesExample]]
-
+[[Inheritance and Interfaces Example|Simple-Inheritance-And-Interfaces-Example]]

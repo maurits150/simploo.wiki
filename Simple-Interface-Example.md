@@ -19,9 +19,6 @@
 		};
 
 		public {
-			Computer = function(self)
-			end;
-
 			setEnabled = function(self, enabled)
 				self.enabled = enabled;
 			end;

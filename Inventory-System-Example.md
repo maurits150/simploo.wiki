@@ -18,9 +18,7 @@
 				local bX2 = bX1 + bH
 				local bY2 = bY1 + bW
 
-				for k, v in pairs(self.items) do
-					return aX1 < bX2 and aX2 > bX1 and aY1 < bY2 and aY2 > bY1
-	                  end
+				return aX1 < bX2 and aX2 > bX1 and aY1 < bY2 and aY2 > bY1
 			end;
 
 			itemOverlap = function(self, item, aX1, aY1, aW, aH)

@@ -1,5 +1,5 @@
-'''
-interface "InventoryItem" {
+```
+	interface "InventoryItem" {
 		private {
 			slotWidth = 0;
 			slotHeight = 0;
@@ -107,4 +107,4 @@ interface "InventoryItem" {
 	print("Adding item 3 returned: ", inv:addItem(item_2, 2, 2))
 
 	inv:debugPrint()
-'''
+```

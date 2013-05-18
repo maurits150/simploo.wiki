@@ -1,18 +1,18 @@
 ```
 	-- Initialize a new class.
-	local class = class("Person")
+	local personClass = class("Person")
 
 	-- Set private member variables
 	---- Method 1:
-	class.private.timesSpoken = 0
+	personClass.private.timesSpoken = 0
 	---- Method 2:
-	class.private({
+	personClass.private({
 		world = "Earth"
 	})
 
 	-- Set public variables
 	---- Method 1:
-	function class.public:speak()
+	function personClass.public:speak()
 		self.timesSpoken = self.timesSpoken + 1
 
 		print("Hello " .. self.world)
@@ -20,14 +20,14 @@
 	end
 
 	---- Method 2
-	class.public({
+	personClass.public({
 		setWorld = function(self, world)
 			self.world = world
 		end
 	})
 
 	-- Register the class.
-	class()
+	personClass()
 
 
 	-- Create a new class instance and call our demo function.

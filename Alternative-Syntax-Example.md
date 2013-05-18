@@ -1,5 +1,5 @@
 ```
--- Initialize a new class.
+	-- Initialize a new class.
 	local class = class("Person")
 
 	-- Set private member variables

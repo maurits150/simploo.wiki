@@ -10,4 +10,6 @@
 
 === Misc Examples ==
 
+[[Alternative Syntax Example|Alternative-Syntax-Example]]
+
 [[Inventory System|Inventory-System-Example]]

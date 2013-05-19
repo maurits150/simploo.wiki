@@ -2,8 +2,12 @@
 	-- Initialize a parent class.
 	local entityClass = class("Entity")
 
-	-- Initialize a new class.
-	local personClass = class("Person")
+	-- Finalize the parent class.
+	entityClass()
+	
+	
+	-- Initialize a child class.
+	local personClass = class("Person") extends("Entity")
 
 	-- Set private member variables
 	---- Method 1:

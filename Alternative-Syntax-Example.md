@@ -1,4 +1,4 @@
-```
+```Lua
 do
 		local inventoryItem = interface("InventoryItem")
 

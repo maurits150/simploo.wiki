@@ -8,7 +8,7 @@
 		inventoryItem.register()
 	end
 
-		do
+	do
 		local inventory = class("Inventory")
 
 		inventory.private({

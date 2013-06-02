@@ -7,7 +7,7 @@
 	
 	
 	-- Initialize a child class.
-	local personClass = class("Person") extends("Entity")
+	local personClass = class("Person", {extends = "Entity"})
 
 	-- Set private member variables
 	---- Method 1:

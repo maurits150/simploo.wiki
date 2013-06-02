@@ -1,5 +1,5 @@
-```Lua
-do
+```
+	do
 		local inventoryItem = interface("InventoryItem")
 
 		inventoryItem.private.slotWidth = 0;

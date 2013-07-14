@@ -67,17 +67,19 @@
 		end
 
 		function inventory.public:debugPrint()
+			local s = ""
 			for x=1, self.width do
 				for y=1, self.height do
 					if self:getItem(x, y) then
-						Msg("(*)")
+						s = s .. "(*)"
 					else
-						Msg("( )")
+						s = s .. "( )"
 					end
-
 				end
-				MsgN("")
+				s = s .. "\n"
 			end
+
+			print(s)
 		end
 
 		inventory.register()

@@ -94,9 +94,9 @@
 		item.register()
 	end
 
-	local item_1 = Item()
-	local item_2 = Item()
-	local item_3 = Item()
+	local item_1 = Item.new()
+	local item_2 = Item.new()
+	local item_3 = Item.new()
 
 	local inv = Inventory(8, 8)
 

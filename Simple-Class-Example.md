@@ -19,7 +19,7 @@
 		};
 	}
 
-	local bank = Bank()
+	local bank = Bank.new()
 	bank:addBalance("John", 10)
 	bank:removebalance("John", 3)
 

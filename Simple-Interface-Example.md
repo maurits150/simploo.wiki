@@ -29,6 +29,6 @@
 		};
 	}
 
-	local computer = Computer()
+	local computer = Computer.new()
 	computer:doPrintMessage("Hello World")
 ```

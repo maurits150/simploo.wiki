@@ -53,7 +53,7 @@
 	}
 
 
-	local atm = ATM()
+	local atm = ATM.new()
 	atm:depositMoney("Charley", 200)
 	atm:withdrawMoney("Charley", 25)
 

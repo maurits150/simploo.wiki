@@ -41,7 +41,7 @@
 
 
 
-	local citizen = Citizen("John Doe", 31, "male", "23 Down Street", "United States")
+	local citizen = Citizen.new("John Doe", 31, "male", "23 Down Street", "United States")
 	citizen:introduceYourself()
 	citizen:sayLocation()
 ```

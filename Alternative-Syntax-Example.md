@@ -98,7 +98,7 @@
 	local item_2 = Item.new()
 	local item_3 = Item.new()
 
-	local inv = Inventory(8, 8)
+	local inv = Inventory.new(8, 8)
 
 	print("Adding item 1 returned: ", inv:addItem(item_1, 2, 2))
 	print("Adding item 2 returned: ", inv:addItem(item_2, 5, 2))

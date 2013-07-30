@@ -13,12 +13,12 @@ interface "InventoryItem" {
 			items = {};
 
 			rectOverlap = function(self, aX1, aY1, aW, aH, bX1, bY1, bW, bH)
-				local aX2 = aX1 + aH
-				local aY2 = aY1 + aW
-				local bX2 = bX1 + bH
-				local bY2 = bY1 + bW
+				local aX2 = aX + aW
+				local aY2 = aY + aH
+				local bX2 = bX + bW
+				local bY2 = bY + bH
 
-				return aX1 < bX2 and aX2 > bX1 and aY1 < bY2 and aY2 > bY1
+				return aX < bX2 and aX2 > bX and aY < bY2 and aY2 > bY
 			end;
 
 			itemOverlap = function(self, item, aX1, aY1, aW, aH)

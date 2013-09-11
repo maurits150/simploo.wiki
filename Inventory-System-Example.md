@@ -1,6 +1,6 @@
 ```
 interface "InventoryItem" {
-		private {
+		public {
 			slotWidth = 0;
 			slotHeight = 0;
 		}
@@ -81,7 +81,7 @@ interface "InventoryItem" {
 	}
 
 	class "Item" implements "InventoryItem" {
-		private {
+		public {
 			slotWidth = 3;
 			slotHeight = 2;
 		}

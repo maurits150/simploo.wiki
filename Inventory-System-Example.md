@@ -12,7 +12,7 @@ interface "InventoryItem" {
 			height = 0;
 			items = {};
 
-			rectOverlap = function(self, aX1, aY1, aW, aH, bX1, bY1, bW, bH)
+			rectOverlap = function(self, aX, aY, aW, aH, bX, bY, bW, bH)
 				local aX2 = aX + aW
 				local aY2 = aY + aH
 				local bX2 = bX + bW

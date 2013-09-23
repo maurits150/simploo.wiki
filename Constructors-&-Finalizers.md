@@ -30,6 +30,8 @@ local account = Account.new()
 print(account:getBalance()) -- 795 !!!
 ```
 
+> The constructor, just like any other member will be influenced by access modifiers. This means that a private constructor cannot be called by anyone but the containing class, and that a protected constructor can only be called by the containing class or it's children.
+
 ### Finalizer
 The finalizer has to be called `__finalize` and has to point to a function.
 

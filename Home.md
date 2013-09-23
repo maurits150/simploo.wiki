@@ -1,3 +1,4 @@
 Welcome to the simploo wiki!
 
-[[Example Usage|Examples]]
+[[Getting Started|Getting-Started]]
+[[Constructors & Finalizers|Constructors-&-Finalizers]]

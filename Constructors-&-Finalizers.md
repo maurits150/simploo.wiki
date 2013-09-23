@@ -30,7 +30,7 @@ local account = Account.new()
 print(account:getBalance()) -- 795 !!!
 ```
 
-> The constructor, just like any other member will be influenced by access modifiers. This means that a private constructor cannot be called by anyone but the containing class, and that a protected constructor can only be called by the containing class or it's children.
+> The constructor can be restricted by access modifiers. This means that a private constructor cannot be called by anyone but the containing class, and that a protected constructor can only be called by the containing class or it's children.
 
 ### Finalizer
 The finalizer has to be called `__finalize` and has to point to a function.
@@ -58,9 +58,9 @@ class "Account" {
 }
 
 local account = Account.new()
--- now eventually the print will show up in the console!
+-- now eventually the print will show up in the console..!
 ```
 
-An important fact about finalizers is that they will not get called immediately after you stop using your class. Lua has a build-in mechanism called the _garbage collector_ which takes care of cleaning up unused variables. However, the garbage collector only runs _periodically and at unpredictable intervals_. This means that your class won't be finalized until the garbage collector decides it's time to run. Also keep in mind that there is no guarantee that __finalize will run when you terminate your Lua host program.
+An important fact about finalizers is that they will not get called immediately after you stop using your class. Lua has a build-in mechanism called the _garbage collector_ that takes care of cleaning up unused variables. However, the garbage collector only runs _periodically and at unpredictable intervals_. This means that your class will not be finalized until the garbage collector decides it's time to run. Also keep in mind that there is no guarantee that __finalize will run at all when you terminate your Lua host program.
 
 > In the case that you want to run the garbage collector quicker, and thus finalize unused instances quicker, you can call the `collectgarbage()` function. This function does nothing more but force the garbage collection to look for unused variables and free them. You can put this function in some kind of timer that runs a few times per second in order to speed up finalization, at the cost of a little performance.

@@ -11,7 +11,7 @@ You can mark one or more members as a metamethod using the `meta` modifier. The 
 
 > The following metamethods are supported right now: __len, __unm, __add, __sub, __mul, __div, __mod, __pow, __concat, __eq, __lt, __le, __tostring, __index, __newindex
 
-Let's first start with a trivial example where we modify the string representation of a class.
+Here's a trivial example where we modify the string representation of a class.
 ```lua
 class "Cat" {
 	public {

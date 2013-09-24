@@ -9,6 +9,8 @@ In ordinary lua, you usually combine multiple metamethods into a single table ca
 
 You can mark one or more members as a metamethod using the `meta` modifier. The members that you mark have to be valid lua metamethods, or the member will go unused.
 
+> The following metamethods are supported right now: __len, __unm, __add, __sub, __mul, __div, __mod, __pow, __concat, __eq, __lt, __le, __tostring, __index, __newindex
+
 Let's first start with a trivial example where we modify the string representation of a class.
 ```lua
 class "Cat" {

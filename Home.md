@@ -10,4 +10,8 @@ Welcome to the simploo wiki!
 
 [[Inheritance|Inheritance]]
 
+[[Finals|Finals]]
+
+[[Abstracts|Abstracts]]
+
 [[Metamethods|Metamethods]]

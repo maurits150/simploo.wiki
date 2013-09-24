@@ -11,6 +11,8 @@ SIMPLOO provides you with the standard set of access modifiers:
 * protected - allow the containing class and it's children to access the given members
 * private - only allow the containing class to access the given members
 
+> Members which haven't been enclosed by an access modifiers will default to private
+
 ### Usage
 To use access modifiers, you simple have to type the modifier name, and enclose any members to which you want to apply the modifier in curly brackets. Don't forget to end your curly brackets with a `;`!
 
@@ -38,4 +40,3 @@ person:askSecret() -- Ask the person nicely for his/her secret. He probably won'
 
 print(person.secret) -- Attempt to rip the secret out of the person's brain (this will cause an error)!
 ```
-

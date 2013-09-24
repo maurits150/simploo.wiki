@@ -2,4 +2,6 @@ Welcome to the simploo wiki!
 
 [[Getting Started|Getting-Started]]
 
+[[Access Modifiers|Access-Modifiers]]
+
 [[Constructors & Finalizers|Constructors-&-Finalizers]]

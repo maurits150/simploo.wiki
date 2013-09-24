@@ -61,7 +61,7 @@ class "Account" { -- Define a new class 'Account'
 }
 ```
 
-What's nice to mention is that this is completely valid Lua. You only have to remember that after every member declaration or modifier, you have to add a trailing `;` (or `,` if you want) to mark it as a table entry, because we're essentially using a big table here to define our implementation. I personally use `;` when I work with tables that define a class, and `,` when I work with tables that hold a collection of data.
+What's nice to mention is that this is completely valid Lua. You only have to remember that after every member declaration or modifier, you have to add a trailing `;` to mark it as a table entry, because we're essentially using a big table here to define our implementation. I personally use `;` when I work with tables that define a class, and `,` when I work with tables that hold a collection of data. Both are valid ways to separate table entries.
 
 To play with your new class, you can instantiate it and try out some class methods!
 

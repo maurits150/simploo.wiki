@@ -1,6 +1,6 @@
 Welcome to the simploo wiki!
 
-## Tutorials
+### Tutorials
 
 [[Getting Started|Getting-Started]]
 

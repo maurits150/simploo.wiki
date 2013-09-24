@@ -7,3 +7,5 @@ Welcome to the simploo wiki!
 [[Access Modifiers|Access-Modifiers]]
 
 [[Constructors & Finalizers|Constructors-&-Finalizers]]
+
+[[Inheritance|Inheritance]]

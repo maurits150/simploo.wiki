@@ -113,4 +113,4 @@ local weatherMonitor = WeatherMonitor.new()
 weatherMonitor:displayOverview()
 ```
 
-> When you extend from one or more classes, the names of these classes will become class members that can be used to explicitly access a parent. This means that you cannot use class members that have the same name as one of your parent classes.
+> When you extend from one or more classes, the names of these classes will become class members that can be used to explicitly access a parent. This means that you cannot define usable class members with the same name as a parent class.

@@ -9,3 +9,5 @@ Welcome to the simploo wiki!
 [[Constructors & Finalizers|Constructors-&-Finalizers]]
 
 [[Inheritance|Inheritance]]
+
+[[Metamethods|Metamethods]]

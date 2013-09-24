@@ -1,5 +1,4 @@
 
-
 ### Background
 
 Inheritance can be described as a process in which one class acquires properties of another class.
@@ -8,9 +7,112 @@ For example; you can create a class called Animal with common functionality such
 
 ### Inheritance
 
-SIMPLOO supports multiple inheritance. This means, that you can make one class extend upon the functionality of one or more other classes.
+SIMPLOO supports multiple inheritance. This means, that you can make one class extend upon the functionality of one or more other classes. Inheritance can be achieved using the `extends` keyword.
 
+Here's a example where we inherit from one class:
+```lua
+class "Animal" {
+	public {
+		doWalk = function(self)
+			print("Walking!")
+		end;
+		
+		doEat = function(self)
+			print("Eating!")
+		end;
+		
+		doSleep = function(self)
+			print("Sleeping!")
+		end;
+	};
+}
 
+class "Dog" extends "Animal" {
+	public {
+		doBark = function(self)
+			print("Woof!")
+		end;
+	};
+}
+
+local dog = Dog.new();
+dog:doWalk() -- prints 'Walking!'
+dog:doEat() -- prints 'Eating!'
+dog:doSleep() -- prints 'Sleeping!'
+dog:doBark() -- prints 'Woof!'
+```
+
+Here's an example where we inherit from two classes:
+```lua
+class "Scanner" {
+	public {
+		getScannedDocument = function(self)
+			print("Beep beep we're scanning!")
+			
+			return "This string represents a document"
+		end;
+	};
+}
+
+class "Printer" {
+	public {
+		printDocument = function(self, document)
+			print("Printing: " .. document)
+		end;
+	};
+}
+
+class "Copier" extends "Scanner, Printer" {
+	public {
+		makeCopy = function(self)
+			local document = self:getScannedDocument()
+			
+			self:printDocument(document)
+		end;
+	};
+}
+
+local copyMachine = Copier.new()
+copyMachine:makeCopy() -- 'Beep beep we're scanning!'   'Printing: This string represents a document'
+```
+
+When you decide to inherit from more than one class, things may get a bit more complicated.
+For example; if you were to inherit from two classes which both have a member function called 'getValue()', then calling that function on yourself would lead to ambiguities: which parent function should we execute?
+Fortunately you can work around this in SIMPLOO by explicitly specifying which parent function to call. 
+
+Here's an example of multiple inheritance where the ambiguity problem is solved:
+```lua
+class "TemperatureGauge" {
+	public {
+		getValue = function(self)
+			return math.random(-20, 50) -- This is just an example value.
+		end;
+	};
+}
+
+class "HumidityGauge" {
+	public {
+		getValue = function(self)
+			return math.random(0, 100) -- This is just an example value.
+		end;
+	};
+}
+
+class "WeatherMonitor" extends "TemperatureGauge, HumidityGauge" {
+	public {
+		displayOverview = function(self)
+			print("Weather Overview:")
+			print("- Temperature: " .. self.TemperatureGauge:getValue()) -- Here we explicitly say that we want to get the value of our TemperatureGauge parent.
+			print("- Humidity: " .. self.HumidityGauge:getValue())
+		end;
+	};
+};
+
+local weatherMonitor = WeatherMonitor.new()
+weatherMonitor:displayOverview()
+```
+
+> When you extend from one or more classes, the names of these classes will become class members that can be used to explicitly access a parent. This means that you cannot use class members that are named the same as one of your parents.
 
 > SIMPLOO uses a registry-like system to find direct access to all members available in a class. This means that you can chain many classes together but still maintain a constant performance when accessing class members. However, the speed of instantiation will decrease when you chain more and more classes together, because the entire class inheritance tree has to be duplicated for use as the new instance.
 

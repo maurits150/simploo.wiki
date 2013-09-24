@@ -1,3 +1,5 @@
+This page will guide you through inheritance in SIMPLOO. The only thing you need is a basic understanding of Lua and object oriented programming.
+
 ### Background
 
 Inheritance can be described as a process in which one class acquires properties of another class.

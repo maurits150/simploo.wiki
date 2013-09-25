@@ -1,17 +1,16 @@
 This page will guide you through metamethods in SIMPLOO. The only thing you need is a basic understanding of Lua and object oriented programming.
 
 ### Background
-Metamethods are functions that can be used to manipulate the behavior of a given object, and are triggered based on events. Some examples of events that can trigger a metamethod are; the addition of two objects, the multiplication of two objects, any access attempt to an entry that's stored in an object, or simply when you want the string representation of an object.
+Metamethods are functions that can be used to manipulate the behavior of a given object, and are triggered based on events. Some examples of events that can trigger a metamethod are; the addition of two objects, the multiplication of two objects, and getting the string representation of an object.
 
-In ordinary lua, you usually combine multiple metamethods into a single table called a metatable, which is then applied to the object which you want to manipulate. In simploo, you don't have to think about metatables. You can directly specify the metamethods that you want to hook into.
+In ordinary lua, you then combine multiple metamethods into a single table called a metatable, which is then applied to the object which you want to manipulate.
 
 ### Metamethods
-
-You can mark one or more members as a metamethod using the `meta` modifier. The members that you mark have to be valid lua metamethods, or the member will go unused.
+In SIMPLOO you don't have to use metatables. You can directly specify the metamethods that you want to hook into. This can be done by marking one or more members as a metamethod using the `meta` modifier. The members that you mark have to be valid lua metamethods, or the member will go unused.
 
 > The following metamethods are supported right now: __len, __unm, __add, __sub, __mul, __div, __mod, __pow, __concat, __eq, __lt, __le, __tostring, __index, __newindex
 
-Here's a trivial example where we modify the string representation of a class.
+Here's an example where we modify the string representation of a class based on the value of a member variable:
 ```lua
 class "Cat" {
 	public {
@@ -25,7 +24,7 @@ class "Cat" {
 	};
 	
 	meta {
-		__tostring = function(self, originalRepresentation)
+		__tostring = function(self, original)
 			if self.age < 1 then
 				return "Cute Kitty"
 			elseif self.age < 10 then
@@ -33,6 +32,7 @@ class "Cat" {
 			elseif self.age >= 10 then
 				return "Old Cat"
 			end
+
 		end;
 	};
 }

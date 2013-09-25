@@ -43,7 +43,7 @@ dog:doSleep() -- prints 'Sleeping!'
 dog:doBark() -- prints 'Woof!'
 ```
 
-> SIMPLOO uses a registry-like system to find direct access to all members available in a class. This means that you can chain many classes together but still maintain a constant performance when accessing class members. However, the speed of instantiation will decrease when you chain more and more classes together, because the entire class inheritance tree has to be duplicated for use as the new instance.
+> SIMPLOO uses a registry-like system to find direct access to all members available in a class. This means that you can chain many classes together but still maintain a constant performance when accessing class members. However, the speed of instantiation will decrease as you chain more and more classes together, because the entire class inheritance tree has to be duplicated every time you create a new instance.
 
 Here's an example where we inherit from two classes:
 ```lua

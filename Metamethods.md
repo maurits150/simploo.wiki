@@ -33,6 +33,7 @@ class "Cat" {
 				return "Old Cat"
 			end
 
+			return original
 		end;
 	};
 }

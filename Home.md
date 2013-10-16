@@ -10,6 +10,8 @@ Welcome to the simploo wiki!
 
 [[Inheritance|Inheritance]]
 
+[[Static Variables|Static-Variables]]
+
 [[Finals|Finals]]
 
 [[Abstracts|Abstracts]]

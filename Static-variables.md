@@ -38,5 +38,5 @@ for i=1, 5 do
 	tblInstances[i] = CountedClass.new()
 end
 
-print(CountedClass:getCount())
+print(CountedClass:getCount()) -- 5!
 ```

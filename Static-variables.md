@@ -2,11 +2,11 @@ This page will guide you through statics in SIMPLOO. The only thing you need is 
 
 ### Background
 
-When you declare a variable as static it's value will be shared across all instances of a class.
-
-For example; you want to track the number of instances of your class. This can be done by defining a static variable `instanceCount`. In your constructor you add 1 to the counter, and in your finalizer you remove 1 from your counter.
+When you declare a variable as static it's value will be shared across all instances of a class, and will be available even if you don't instantiate your class.
 
 ### Example
+
+Lets say you want to track the number of instances of your class. This can be done by defining a static variable `instanceCount`. In your constructor you add 1 to the counter, and in your finalizer you remove 1 from your counter. By defining a static function called getCount you can then request the number of instances from your class.
 
 ```lua
 class "CountedClass" {

@@ -12,4 +12,8 @@ Welcome to the simploo wiki!
 
 [[Static Variables|Static-Variables]]
 
+[[Constant Variables|Constant-Variables]]
+
+[[Abstract Variables|Abstract-Variables]]
+
 [[Metamethods|Metamethods]]

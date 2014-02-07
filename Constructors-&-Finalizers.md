@@ -32,7 +32,7 @@ local account = Account.new(512)
 print(account:getBalance()) -- 512 !!!
 ```
 _Examples 2: Constructors with inheritance_
-```
+```lua
 class "Account" {
 	public {
 		__construct = function(self, initialBalance)

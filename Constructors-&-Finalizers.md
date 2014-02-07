@@ -10,11 +10,13 @@ This is where constructors and finalizers come into play. As the names suggest; 
 ### Constructor
 The constructor has to be named `__construct` and has to point to a function.
 
+_Examples 1: A simple constructor_
+
 ```lua
 class "Account" {
 	public {
-		__construct = function(self)
-			self.balance = math.random(0, 1000) -- Now every time we create a new Account it will have a random balance between 1 and 1000.
+		__construct = function(self, initialBalance)
+			self.balance = initialBalance -- Now every time we create a new Account it will have the initial balance you pass to the new function.
 		end;
 		
 		getBalance = function(self)
@@ -26,8 +28,45 @@ class "Account" {
 	};
 }
 
-local account = Account.new()
-print(account:getBalance()) -- 795 !!!
+local account = Account.new(512)
+print(account:getBalance()) -- 512 !!!
+```
+_Examples 2: Constructors with inheritance_
+```
+class "Account" {
+	public {
+		__construct = function(self, initialBalance)
+			self.balance = initialBalance -- Now every time we create a new Account it will have the initial balance you pass to the 'new' function.
+		end;
+		
+		getBalance = function(self)
+			return self.balance
+		end;
+	};
+	private {
+		balance = 0;
+	};
+}
+
+class "SavingsAccount" extends "Account" {
+    public {
+        __construct = function(self, initialBalance, interestRate)
+        	self.Account(initialBalance) -- Call the parent class constructor.
+        	
+			self.interest = interestRate
+        end;
+        
+        getInterest = function(self)
+        	return self:getBalance() / 100 * self.interest
+        end;
+    };
+    private {
+        interest = 0;
+    };
+}
+
+local account = SavingsAccount.new(512, 1.9)
+print(account:getInterest())
 ```
 
 > The constructor can be restricted by access modifiers. This means that a private constructor cannot be called by anyone but the containing class, and that a protected constructor can only be called by the containing class or it's children.

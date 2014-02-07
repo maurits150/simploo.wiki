@@ -31,6 +31,9 @@ class "Account" {
 local account = Account.new(512)
 print(account:getBalance()) -- 512 !!!
 ```
+
+> The constructor can be restricted by access modifiers. This means that a private constructor cannot be called by anyone but the containing class, and that a protected constructor can only be called by the containing class or it's children.
+
 _Examples 2: Constructors with inheritance_
 ```lua
 class "Account" {
@@ -68,8 +71,7 @@ class "SavingsAccount" extends "Account" {
 local account = SavingsAccount.new(512, 1.9)
 print(account:getInterest())
 ```
-
-> The constructor can be restricted by access modifiers. This means that a private constructor cannot be called by anyone but the containing class, and that a protected constructor can only be called by the containing class or it's children.
+> Because SIMPLOO has multiple inheritance, you have to manually call the constructor of each parent you inherit from.
 
 ### Finalizer
 The finalizer has to be called `__finalize` and has to point to a function.

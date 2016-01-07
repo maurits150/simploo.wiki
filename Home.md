@@ -14,6 +14,8 @@ Welcome to the simploo wiki!
 
 [[Constant Variables|Constant-Variables]]
 
+[[Namespaces|Namespaces]]
+
 [[Abstract Variables|Abstract-Variables]]
 
 [[Metamethods|Metamethods]]

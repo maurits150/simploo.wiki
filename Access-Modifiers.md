@@ -11,7 +11,7 @@ SIMPLOO provides you with the standard set of access modifiers:
 * protected - allow the containing class and it's children to access the given members
 * private - only allow the containing class to access the given members
 
-> Members which haven't been enclosed by an access modifier will default to private.
+> Members which haven't been enclosed by an access modifier will default to **public**.
 
 ### Usage
 To use access modifiers, you simple have to type the modifier name, and enclose any members to which you want to apply the modifier in curly brackets. Don't forget to end your curly brackets with a `;`!

@@ -1,21 +1,7 @@
-Welcome to the simploo wiki!
+### SIMPLOO `2.0` Wiki
 
-### Tutorials
+Todo
 
-[[Getting Started|Getting-Started]]
+--
 
-[[Access Modifiers|Access-Modifiers]]
-
-[[Constructors & Finalizers|Constructors-&-Finalizers]]
-
-[[Inheritance|Inheritance]]
-
-[[Static Variables|Static-Variables]]
-
-[[Constant Variables|Constant-Variables]]
-
-[[Namespaces|Namespaces]]
-
-[[Abstract Variables|Abstract-Variables]]
-
-[[Metamethods|Metamethods]]
+Click [[here|1.0-index]] to see the simploo 1.0 wiki pages.

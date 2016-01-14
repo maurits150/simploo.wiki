@@ -10,13 +10,13 @@
 
 ### General Guides
 
-[[Classes Guide|Classes Guide]]
+[[Classes|Classes Guide]]
 
 [[Inheritance|Inheritance Guide]]
 
-[[Modifiers Guide|Modifiers Guide]]
+[[Modifiers|Modifiers Guide]]
 
-[[Namespaces Guide|Namespaces Guide]]
+[[Namespaces|Namespaces Guide]]
 
 ### Miscellaneous
 

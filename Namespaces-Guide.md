@@ -15,6 +15,8 @@ When creating this structure SIMPOO will never overwrite any of them, but only c
 
 You can either either declare a namespace inside the class name directly, or use the `namespace` keyword. When using the `namespace` keyword, all subsequently created classes will automatically be assigned to this namespace.
 
+> When you don't want to use a namespace, it's best to still call `namespace ""` in your code to unset any previous namespaces that were set.
+
 ### Using namespaces
 
 Having to type the full namespace whenever you want an instance of a class can be tedious work and make your code look less organized. For this reason we added the `using` and `as` keywords which allow you to create an alias for a full class namespace declaration. This function creates the alias by changing the function environment of all your class methods so it will not exist outside of these methods . The alias will automatically be assigned to all subsequently created classes, until you call the `namespace` keyword again.

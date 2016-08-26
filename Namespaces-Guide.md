@@ -42,3 +42,16 @@ class "House" {
     createPets = function() Snuffy.new() end;
 }
 ```
+
+Or use all classes inside a namespace;
+
+
+```Lua
+namespace "world.city"
+
+using "world.animals.*"
+
+class "House" {
+    createPets = function() Dog.new(); Horse.new() end;
+}
+```

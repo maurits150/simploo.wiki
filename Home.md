@@ -12,7 +12,6 @@ The `1.0` wiki is pretty complete on its own and should be able to help you to g
 
 [[Configuration|Configuration]]
 
-[[Syntax|Syntax]]
 
 ### General Guides
 
@@ -25,6 +24,8 @@ The `1.0` wiki is pretty complete on its own and should be able to help you to g
 [[Namespaces|Namespaces Guide]]
 
 ### Miscellaneous
+
+[[Syntax Reference|Syntax Reference]]
 
 [[Code Examples|Code Examples]]
 

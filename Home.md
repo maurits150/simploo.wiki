@@ -15,13 +15,11 @@ The `1.0` wiki is pretty complete on its own and should be able to help you to g
 
 ### General Guides
 
-[[Classes|Classes Guide]]
+[[Getting Started|Getting Started Guide]]
 
-[[Modifiers|Modifiers Guide]]
+[[Namespaces|Metamethods Guide]]
 
-[[Inheritance|Inheritance Guide]]
-
-[[Namespaces|Namespaces Guide]]
+[[Metamethods|Metamethods Guide]]
 
 ### Miscellaneous
 

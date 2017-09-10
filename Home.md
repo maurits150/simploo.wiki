@@ -18,9 +18,9 @@ The `1.0` wiki is pretty complete on its own and should be able to help you to g
 
 [[Classes|Classes Guide]]
 
-[[Inheritance|Inheritance Guide]]
-
 [[Modifiers|Modifiers Guide]]
+
+[[Inheritance|Inheritance Guide]]
 
 [[Namespaces|Namespaces Guide]]
 

@@ -20,5 +20,3 @@
 [[Syntax Reference|Syntax Reference]]
 
 [[Code Examples|Code Examples]]
-
-[[Contributing|Contributing]]

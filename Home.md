@@ -15,6 +15,10 @@
 
 [[Metamethods|Metamethods Guide]]
 
+### Extending simploo
+
+[[Hooks|Hooks]]
+
 ### Miscellaneous
 
 [[Syntax Reference|Syntax Reference]]

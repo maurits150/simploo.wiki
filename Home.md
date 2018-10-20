@@ -6,8 +6,7 @@
 
 [[Configuration|Configuration]]
 
-
-### General
+### General Usage
 
 [[Getting Started|Getting Started Guide]]
 
@@ -19,9 +18,9 @@
 
 [[Syntax Reference|Syntax Reference]]
 
-### Community Contributions
+### Plugins
 
-[[Support for getters & setters|Community Getters And Setters]]
+[[Getters & Setters|Getters And Setters]]
 
 ### Old stuff
 

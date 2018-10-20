@@ -7,7 +7,7 @@
 [[Configuration|Configuration]]
 
 
-### General Guides
+### General
 
 [[Getting Started|Getting Started Guide]]
 
@@ -15,12 +15,14 @@
 
 [[Metamethods|Metamethods Guide]]
 
-### Extending simploo
-
 [[Hooks|Hooks]]
-
-### Miscellaneous
 
 [[Syntax Reference|Syntax Reference]]
 
-[[Code Examples|Code Examples]]
+### Community Contributions
+
+[[Support for getters & setters|Community Getters And Setters]]
+
+### Old stuff
+
+[[ Simploo 1.0 wiki backup | _-1.0-Wiki-Backup ]]

@@ -3,7 +3,9 @@ By default, SIMPLOO exposes the following functions and variables as globals.
 They may look confusing when not used in context, please refer to the general usage articles on the wiki to see how they are used.
 
 ```lua
-null = "NullVariable_WgVtlrvpP194T7wUWDWv2mjB" -- Parsed into nil value when assigned to a class member, use this to instantiate members with a nil value. The string is random in order to avoid accidental collisions with actual strings.
+-- Parsed into nil value when assigned to a class member, because you can't assign a nil value in a table and preserve the key otherwise.
+-- Use this to instantiate members with a nil value. The string is random in order to avoid accidental collisions with actual strings.
+null = "NullVariable_WgVtlrvpP194T7wUWDWv2mjB"
 
 class(className, classOperation)
 

@@ -1,0 +1,1 @@
+See this issue for code example on how to implement getters & setters: https://github.com/maurits150/simploo/issues/6

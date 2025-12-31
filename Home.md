@@ -1,3 +1,7 @@
+## SIMPLOO `3.0 Wiki
+
+See [http://maurits150.github.io/simploo/](http://maurits150.github.io/simploo/)
+
 ## SIMPLOO `2.0` Wiki
 
 ### Getting Started
